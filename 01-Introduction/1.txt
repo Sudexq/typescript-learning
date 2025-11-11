@@ -1,0 +1,9 @@
+TypeScript, JavaScript in üst kümesindedir. 
+Tür hatalarını yok eder.
+Daha hassas bir şekilde JavaScript yazmak. Problemleri minimize etmek.
+Type Safety: Mesela JS te 2 + "2" yaptığında 22 sonucunu alırsın ve bu hatalıdır. TypeScript buna izin vermez.
+
+WHAT TYPESCRIPT DOES?
+Static Checking: Kodu analiz eder, hata var mı yok mu diye kontrol eder. Ve uyarır.
+
+TypeScript is a development tool. Project still runs JS.

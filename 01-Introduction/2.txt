@@ -1,0 +1,52 @@
+node -v
+npm -v
+---------------------------
+npm install typescript
+---------------------------
+Globally Installing TypeScript
+
+via npm
+You can use npm to install TypeScript globally, this means that you can use the tsc command anywhere in your terminal.
+
+npm install -g typescript
+
+tsc -v 
+
+---------------------------
+Let's create a simple "Hello, World!" program to verify your TypeScript setup.
+
+Create a new file named hello.ts with the following content:
+hello.ts
+-----------------
+function greet(name: string): string {
+  return `Hello, ${name}!`;
+}
+const message: string = greet("World");
+console.log(message);
+-----------------
+
+Compile your TypeScript code:
+-----------------
+npx tsc hello.ts
+-----------------
+
+This will generate a hello.js file in the same directory:
+-----------------
+function greet(name) {
+  return "Hello, ".concat(name, "!");
+}
+const message = greet("World");
+console.log(message);
+-----------------
+
+Run the compiled JavaScript:
+-----------------
+node hello.js
+-----------------
+
+You should see the output:
+Hello, World!
+---------------------------
+npx: node package executer
+
+Not: 
